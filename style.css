@@ -495,6 +495,45 @@ body {
   border-top: 1px solid var(--border);
 }
 
+.mini-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.mini-stats > div {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+}
+
+.mini-num {
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.mini-label {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.project-list strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .mini-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .project-split {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -540,29 +579,6 @@ body {
   display: block;
 }
 
-.placeholder-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-}
-
-.project-placeholder {
-  background: transparent;
-  border-style: dashed;
-  padding: 1.5rem;
-  margin-bottom: 0;
-}
-
-.project-placeholder .project-title {
-  font-size: 1.05rem;
-  margin-bottom: 0.4rem;
-}
-
-.project-placeholder .project-lede {
-  margin-bottom: 0;
-  font-size: 0.9rem;
-}
-
 @media (max-width: 960px) {
   .process {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -571,7 +587,6 @@ body {
 
 @media (max-width: 768px) {
   .card-row,
-  .placeholder-grid,
   .project-split {
     grid-template-columns: 1fr;
   }
